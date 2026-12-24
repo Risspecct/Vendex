@@ -207,3 +207,4 @@ Vendex aims to modernize small and medium businesses by:
 * Preventing over-ordering
 * Connecting owners directly with manufacturers
 * Providing AI-driven business intelligence
+
